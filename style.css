@@ -1,5 +1,22 @@
 header{
-    background-color: #D99B21
-    rgb(216, 237, 100) 
+    background-color: #a53733;
+    color: rgb(255, 140, 73);
     text-align: #CF4173;
+    max-width: 800px;
+    margin: 0 auto;
+    padding:16px;
+}
+main{
+    background-color: #a53733;
+    color: rgb(255, 140, 73);
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 16px;
+}
+article{
+    display: flex;
+}
+img{
+    width: 100px;
+    height: 100px;
 }
